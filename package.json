@@ -1,0 +1,32 @@
+{
+  "name": "safe-landing",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "test": "node --no-addons --test",
+    "demo": "node --no-addons cli.js demo",
+    "quote": "node --no-addons cli.js quote",
+    "check": "node --no-addons cli.js check"
+  },
+  "dependencies": {
+    "solana-agent-kit": "2.0.10",
+    "@solana/web3.js": "1.98.4",
+    "viem": "2.58.13",
+    "zod": "4.6.7"
+  },
+  "overrides": {
+    "ws": "8.23.0",
+    "solana-agent-kit": {
+      "@openai/agents": "0.23.2",
+      "@langchain/core": "1.5.4",
+      "ai": "7.1.5",
+      "zod": "4.6.7"
+    },
+    "jayson": "5.1.0"
+  }
+}
